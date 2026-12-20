@@ -60,7 +60,7 @@
       "pattern": "^https://",
       "maxLength": 500,
       "default": null,
-      "description": "リンク（任意）。https:// のURLのみ。個人を特定するページ（SNSのプロフィールなど）は貼らない。成果物そのものの公開URLや、公開リポジトリのURLを想定"
+      "description": "リンク（任意）。https:// のURLのみ。GitHub連携した事例では交換相手が開けるGitHub URL（公開リポジトリ、または公開置き場の公開版カードURL）を入れる。プライベートリポジトリのURLや、個人を特定するページ（SNSのプロフィールなど）は貼らない"
     },
     "learning": {
       "type": "string",

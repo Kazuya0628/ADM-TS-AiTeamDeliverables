@@ -59,8 +59,12 @@ test('文面の先頭は「【お願い】…」で始まり、末尾は「…�
 
 test('文面にトークンらしき長い英数字列が含まれていない（簡易チェック）', () => {
   // テンプレートに秘密情報（APIキー等）を書き込んでしまったら気づけるようにするための目印。
-  // 正常な文面の最長の英数字連続は artifactName（12字）程度
-  assert.doesNotMatch(text, /[A-Za-z0-9]{16,}/);
+  // 交換置き場の公開GitHub URLだけは既知の公開情報なので除いてから調べる
+  const withoutPublicUrl = text.replaceAll(
+    'https://github.com/Kazuya0628/ADM-TS-AiTeamDeliverables/tree/main/apps/muse-surechigai/exchange',
+    '',
+  );
+  assert.doesNotMatch(withoutPublicUrl, /[A-Za-z0-9]{16,}/);
 });
 
 test('文面がサイトのJSにハードコードされていない（data/request-template.json 一元管理）', () => {

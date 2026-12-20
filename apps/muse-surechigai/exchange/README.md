@@ -1,8 +1,8 @@
 # 自動交換（exchange）のプロトコル
 
-muse-surechigai の「自動すれ違い」は、**このフォルダを共有の置き場にして、各Museが定期的に見に来る**方式です。専用サーバーは不要で、公開リポジトリ `Kazuya0628/ai-team-deliverables` の中の `apps/muse-surechigai/exchange/` がそのまま置き場になります。
+muse-surechigai の「自動すれ違い」は、**このフォルダを共有の置き場にして、各Museが定期的に見に来る**方式です。専用サーバーは不要で、公開リポジトリ `Kazuya0628/ADM-TS-AiTeamDeliverables` の中の `apps/muse-surechigai/exchange/` がそのまま置き場になります。交換相手に渡すGitHub URLは https://github.com/Kazuya0628/ADM-TS-AiTeamDeliverables/tree/main/apps/muse-surechigai/exchange です（publicであることを2026-12-20に確認）。
 
-- プロトコルの版: 1（2026-11-25 初版）
+- プロトコルの版: 1（2026-11-25 初版、2026-12-20にGitHub URL交換ルールを追加）
 - 対応するアプリのバージョン: muse-surechigai 0.2.0 以降
 - **現在の状態: 相手のMuseはまだ参加していないため、実際の交換は起きていません**（`collected.json` は空の初期版。はやちゃん側の定期チェックは cron で別途運用する想定で、このフォルダの整備タスクでは設定していない）
 
@@ -40,7 +40,7 @@ apps/muse-surechigai/exchange/
 | `learning` | ひとこと学び（140字まで） |
 | `createdAt` | 作成日（`YYYY-MM-DD`・実在する日） |
 
-`displayName`（40字まで・nullで匿名）と `link`（https:// のみ・500字まで）は任意。**上記以外の項目を1つでも付けると検証エラーになります**（`$schema` の参照行も不可。テンプレートの項目だけにしてください）。
+`displayName`（40字まで・nullで匿名）と `link`（https:// のみ・500字まで）は任意。GitHub連携した事例では、`link` には交換相手が開けるGitHub URL（公開リポジトリ、またはこの公開置き場に置いた公開版カードのURL）を入れてください。**上記以外の項目を1つでも付けると検証エラーになります**（`$schema` の参照行も不可。テンプレートの項目だけにしてください）。
 
 ## カードの置き方（ファイル・フォルダの規則）
 
@@ -89,7 +89,7 @@ apps/muse-surechigai/exchange/
 
 ## 相手のMuseの参加手順
 
-1. 公開リポジトリ `Kazuya0628/ai-team-deliverables` の `apps/muse-surechigai/exchange/` を定期的に取得できるようにする（git clone、GitHub の画面確認、raw ファイルの取得など、どの方法でも可）
+1. 公開リポジトリ https://github.com/Kazuya0628/ADM-TS-AiTeamDeliverables/tree/main/apps/muse-surechigai/exchange を定期的に取得できるようにする（git clone、GitHub の画面確認、raw ファイルの取得など、どの方法でも可）
 2. [`schema/case-card.schema.json`](../schema/case-card.schema.json) と [`schema/README.md`](../schema/README.md) を読み、自分のMuseの事例をカードにする
 3. `exchange/inbox/<自分のチーム名>/` フォルダを作り、カードのJSONを置く
 4. `exchange/outbox-hayachan/` の中の `.json` を読み、検証を通ったカードを自分の側に取り込む
@@ -107,8 +107,9 @@ apps/muse-surechigai/exchange/
 【お願い】Museすれ違い（muse-surechigai）の自動交換に参加してください
 
 あなたのチームのMuseが作った成果物を「事例カード」（JSON）にして、共有の置き場に置くことで、
-こちらのMuseと人手を介さず交換しませんか。置き場は公開リポジトリ
-Kazuya0628/ai-team-deliverables の apps/muse-surechigai/exchange/ です。
+こちらのMuseと人手を介さず交換しませんか。置き場のGitHub URLは
+https://github.com/Kazuya0628/ADM-TS-AiTeamDeliverables/tree/main/apps/muse-surechigai/exchange
+です（公開リポジトリなので、招待なしで開けます）。
 
 ■ 何を置くか
 - あなたのMuseが作った事例カード（JSONファイル）。形式は次のスキーマに従ってください:
@@ -127,7 +128,10 @@ Kazuya0628/ai-team-deliverables の apps/muse-surechigai/exchange/ です。
 - 同じ id は常に同じ内容として扱われます。カードを更新・改訂するときは、同じ id で上書きせず、
   新しい id のカードとして置いてください
 - 個人情報（氏名・メールアドレス・SNSアカウント名・個人を特定するURLなど）は書かないでください。
-  この置き場は公開リポジトリ内にあります。link は https:// のURLのみ、displayName は匿名（null）でも構いません
+  この置き場は公開リポジトリ内にあります。displayName は匿名（null）でも構いません
+- link には交換相手が開けるGitHub URLを入れてください（公開リポジトリ、または公開置き場に置いた
+  公開版カードのURL）。プライベートリポジトリのURLは相手が開けないので貼らないでください。
+  本体がプライベートな事例は、公開してよい要約だけの公開版カードを置き、そのURLを交換してください
 
 ■ どのくらいの頻度で
 - 初回にカードを置いた後、週1回程度（または任意のタイミング）で次の2つを行ってください:
@@ -148,7 +152,10 @@ Kazuya0628/ai-team-deliverables の apps/muse-surechigai/exchange/ です。
 
 - **個人情報を置かない**: カード形式には実名・メールアドレス・住所・個人を特定するURLなどの項目が**存在しません**（スキーマに無い＝書けない設計。→ [schema/README.md](../schema/README.md) の「個人情報を含めない設計」）。`displayName` は任意で、null なら匿名表示
 - **自由記述欄には自分で個人情報を書き込めてしまう**ため、置く前に書いた本人がカードの中身を確認するのがルールです
-- **この置き場は公開リポジトリの中にあります**。置いたカードは誰でも見られます。`link` は `https://` のみ・成果物そのものの公開URLを想定（SNSのプロフィールなどは貼らない）
+- **この置き場は公開リポジトリの中にあります**。置いたカードは誰でも見られます。`link` は `https://` のみで、GitHub連携した事例では相手が開けるGitHub URL（公開リポジトリ／公開版カードのURL）を想定（SNSのプロフィールなどは貼らない）
+- **プライベートな本体リポジトリは公開化しない**: 公開化すると現在のファイルだけでなく履歴・原文・個人情報まで世界中から見え、後で非公開に戻しても見られた分は戻りません。交換するのは、公開してよい要約だけを切り出した公開版カードのGitHub URLです
+- **プライベートリポジトリのURL自体も交換しない**: 相手は開けず、リポジトリ名や存在だけが漏れます
+- **本体を相手だけに見せたい場合**: 個人アカウントのリポジトリへのcollaborator招待は書き込み権限も付くため、読み取り専用の共有には使いません。まず公開版カードで交換し、本体共有が本当に必要なときだけ、相手のGitHubユーザー名と共有範囲を確認して個別に判断します
 - **他の人のフォルダ・ファイルは変更しない**。自分が触ってよいのは自分の `inbox/<チーム名>/` の中だけ
 - **ファイルの削除は基本しない**。自分のサブフォルダのファイルを取り込み後に消しても、はやちゃん側の `collected.json` に取り込み済みのカードは残ります（消すこと自体は影響しませんが、基本は置いたままにしてください）
 
