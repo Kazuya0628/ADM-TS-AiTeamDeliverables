@@ -53,8 +53,8 @@ test('文面は exchange/README.md の確定テンプレートと1文字も違�
 });
 
 test('文面の先頭は「【お願い】…」で始まり、末尾は「…大歓迎です。」で終わる', () => {
-  assert.ok(text.startsWith('【お願い】Museすれ違い（muse-surechigai）の自動交換に参加してください\n'));
-  assert.ok(text.endsWith('よろしくお願いします。まずは1枚だけでも大歓迎です。'));
+  assert.ok(text.startsWith('【お願い】Museすれ違い（GitHub URL交換）に参加してください\n'));
+  assert.ok(text.endsWith('よろしくお願いします。まずは1件だけでも大歓迎です。'));
 });
 
 test('文面にトークンらしき長い英数字列が含まれていない（簡易チェック）', () => {
@@ -96,8 +96,8 @@ test('LINEリンク: 日本語・改行・記号・文中のURLが期待どお�
   const encoded = lineUrl.slice(invite.lineSharePrefix.length);
   assert.ok(encoded.startsWith('%E3%80%90%E3%81%8A%E9%A1%98%E3%81%84%E3%80%91'), '冒頭は【お願い】のUTF-8パーセントエンコード');
   assert.ok(encoded.includes('%0A'), '改行は %0A');
-  assert.ok(encoded.includes('%22'), 'ダブルクォート（format: "muse-surechigai-pack"）は %22');
-  assert.ok(encoded.includes('%3C'), '<（inbox/<あなたのチーム名>/）は %3C');
+  assert.ok(!text.includes('muse-surechigai-pack'), 'JSONパック形式の記述は廃止済み');
+  assert.ok(!text.includes('inbox/'), 'inboxへのJSON配置の記述は廃止済み');
   assert.ok(encoded.includes('https%3A%2F%2F'), '文中の https:// は %3A %2F にエンコードされ、復元すれば壊れない');
 });
 
