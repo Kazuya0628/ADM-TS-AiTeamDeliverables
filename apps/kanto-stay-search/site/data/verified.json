@@ -1,1607 +1,1634 @@
 {
-  "schemaVersion": 1,
-  "priceBasis": "perRoomStayTaxIncluded",
-  "updatedAt": "2026-12-18T09:50:00+09:00",
+  "about": {
+    "howToAdd": "ブラウザで予約ページを開き、宿名・部屋タイプ・1部屋総額（税込）・食事条件・キャンセル条件を確認してから entries に追加する。項目の説明は README.md の「データの追加方法」。追加後は npm run validate で検証する。",
+    "limit": "このアプリは予約サイトから自動で空室を取りに行かない。画面に出るのは、人が予約ページを開いて確認し、このファイルに追加した宿だけ。",
+    "reason": "2026-11-24 にブラウザで楽天トラベルとBooking.comを実際に開いて確認し、条件に合う6件を登録した（楽天1件・Booking.com 5件。うちJun Resort 九十九里は即時確定ではない問い合わせ型）。熱海と東京は同じ条件で1万円以内の該当がなかった（東京の最安は女性専用・会員限定のため対象外）。",
+    "rule": "登録できるのは、予約ページで空室と「1部屋あたり・泊数合計・税込」の総額を実際に確認できた宿だけ。1人あたりの料金は登録しない。",
+    "status": "確認済みの宿は60件（2026-12-25 10:00 JST 時点。優先4エリア（熱海・湯河原／東京／千葉／神奈川）は2026-12-25にBooking.comの宿ページを直接確認して再登録：2027-01-01分3件、01-08〜02-26分各4件、計35件（2027-01-01の熱海・湯河原は条件に合う宿が0件、熱海最安は税込21,172円）。埼玉・茨城・栃木・群馬は2026-12-18確認分（2027-01-01〜02-12）を保持し、02-19・02-26分は未確認。2026-12-25分は対象期間外のため削除。予算は1部屋総額15,000円以内（税込）。会員限定料金のみ・2部屋分の表示・ドミトリーベッド複数個・女性専用・大人4名宿泊を確定できない部屋（ツインルーム等）・税込合計を確定できない宿は除外。"
+  },
   "entries": [
     {
-      "id": "nonoteru-narita-20261225",
-      "hotelName": "ののてる成田",
-      "areaId": "chiba",
-      "location": "千葉県成田市",
-      "roomType": "エコノミー4人部屋　共用バスルーム（シングルベッド4台）",
-      "planName": "フレキシブル＋朝食込み",
-      "priceTotal": 9000,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "breakfast",
-        "label": "朝食付き（宿泊料金に含まれます）"
-      },
-      "cancellation": {
-        "text": "2026年12月24日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2026-12-25",
-        "checkout": "2026-12-26",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:10:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、1部屋1泊の税込総額9,000円を確認（朝食付き（宿泊料金に含まれます）・2026年12月24日前までキャンセル無料）"
-    },
-    {
-      "id": "kusatsu-guesthouse-gyoten-20261225",
-      "hotelName": "草津温泉 ゲストハウス暁天",
-      "areaId": "gunma",
-      "location": "群馬県草津町",
-      "roomType": "4人部屋　共用バスルーム（布団4組）",
-      "planName": "（プラン名なし）",
-      "priceTotal": 10000,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
+      "areaId": "tokyo",
       "cancellation": {
         "text": "返金不可"
       },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
       "conditions": {
-        "checkin": "2026-12-25",
-        "checkout": "2026-12-26",
         "adults": 4,
+        "checkin": "2027-01-01",
+        "checkout": "2027-01-02",
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/cao-jin-wen-quan-min-bo-xiao-tian.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:10:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥10,000 税・手数料込 込消費税/VAT10%」と表示され、1部屋1泊の税込総額10,000円を確認（素泊まり（食事なし）・返金不可）"
-    },
-    {
-      "id": "machiyado-motomachi-20261225",
-      "hotelName": "まちやど　Motomachi",
-      "areaId": "ibaraki",
-      "location": "茨城県大子町",
-      "roomType": "ファミリールーム（シングルベッド6台）",
-      "planName": "コスパ良し",
-      "priceTotal": 8740,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（朝食はオプション）"
-      },
-      "cancellation": {
-        "text": "一部返金可"
-      },
-      "conditions": {
-        "checkin": "2026-12-25",
-        "checkout": "2026-12-26",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/matiyado-motomachi.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:10:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥8,740 税・手数料込」と表示され、1部屋1泊の税込総額8,740円を確認（素泊まり（朝食はオプション）・一部返金可）"
-    },
-    {
-      "id": "retrospect-stay-yokohama-93126v-20261225",
-      "hotelName": "RetroSpect Stay Yokohama - Vacation STAY 93126v",
-      "areaId": "kanagawa",
-      "location": "神奈川県横浜市中区",
-      "roomType": "スタジオ　アパートメント（シングルベッド4台）",
-      "planName": "フレキシブル",
-      "priceTotal": 14726,
-      "priceBasis": "perRoomStayTaxIncluded",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥8,500 税・手数料込」と表示され、税込総額8,500円を確認（返金不可）（清掃料金は「込」の列挙に含まれ、合計表示も￥8,500 税・手数料込で一致することを再確認）",
+      "hotelName": "Ninja Inn 忍隠家 五反野",
+      "id": "ninja-inn-gotanno-20270101",
+      "location": "東京都足立区",
       "meal": {
         "code": "none",
         "label": "素泊まり（食事なし）"
       },
-      "cancellation": {
-        "text": "2026年12月20日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2026-12-25",
-        "checkout": "2026-12-26",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama-vacation-stay-93126v.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:25:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥14,726 税・手数料込」と表示され、1部屋1泊の税込総額14,726円を確認（素泊まり（食事なし）・2026年12月20日前までキャンセル無料）"
-    },
-    {
-      "id": "condominium-agasankusu-20261225",
-      "hotelName": "コンドミニアム　アガサンクス",
-      "areaId": "saitama",
-      "location": "埼玉県久喜市",
-      "roomType": "ファミリールーム　共用バスルーム（シングルベッド3台・布団3組）",
-      "planName": "フレキシブル＋朝食込み",
-      "priceTotal": 14000,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "breakfast",
-        "label": "朝食付き（宿泊料金に含まれます）"
-      },
-      "cancellation": {
-        "text": "2026年12月24日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2026-12-25",
-        "checkout": "2026-12-26",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/kondominiamu-agasankusu.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:10:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥14,000 ＋税（￥1,273）込消費税」と表示され、1部屋1泊の税込総額14,000円を確認（朝食付き（宿泊料金に含まれます）・2026年12月24日前までキャンセル無料）"
-    },
-    {
-      "id": "sky-villa-yugawara-20261225",
-      "hotelName": "Sky Villa 湯河原 オーシャンビュー個室 無料送迎 無料駐車場 シャワー24時間",
-      "areaId": "shizuoka-east",
-      "location": "神奈川県湯河原町",
-      "roomType": "ファミリースイート　バルコニー付（布団5組）",
-      "planName": "フレキシブル",
-      "priceTotal": 13000,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（朝食￥600有料）"
-      },
-      "cancellation": {
-        "text": "2026年12月19日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2026-12-25",
-        "checkout": "2026-12-26",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:10:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,800 ＋税・手数料（￥1,200）」と表示され、1部屋1泊の税込総額13,000円を確認（素泊まり（朝食￥600有料）・2026年12月19日前までキャンセル無料）"
-    },
-    {
-      "id": "akira-peak-house-annex-20261225",
-      "hotelName": "Akira Peak House annex",
-      "areaId": "tochigi",
-      "location": "栃木県日光市",
-      "roomType": "2ベッドルーム　ハウス（布団4組）",
-      "planName": "フレキシブル",
-      "priceTotal": 11500,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "2026年12月20日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2026-12-25",
-        "checkout": "2026-12-26",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/akira-peak-house-annex.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:10:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥8,000 ＋税・手数料（￥3,500）」と表示され、1部屋1泊の税込総額11,500円を確認（素泊まり（食事なし）・2026年12月20日前までキャンセル無料）"
-    },
-    {
-      "id": "plaza-de-la-brea-20261225",
-      "hotelName": "Plaza de La Brea",
-      "areaId": "tokyo",
-      "location": "東京都豊島区",
-      "roomType": "ロフト（布団1組・ソファベッド1台、人数:4）",
       "planName": "（プラン名なし）",
-      "priceTotal": 13951,
+      "planUrl": "https://www.booking.com/hotel/jp/ninja-inn-ren-yin-jia-wu-fan-ye.ja.html?checkin=2027-01-01&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0",
       "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "2026年12月19日までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2026-12-25",
-        "checkout": "2026-12-26",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/plaza-de-la-brea-tokyo.ja.html?checkin=2026-12-25&checkout=2026-12-26&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:10:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,951 ＋税・手数料（￥4,000）」と表示され、1部屋1泊の税込総額13,951円を確認（素泊まり（食事なし）・2026年12月19日までキャンセル無料）"
+      "priceTotal": 8500,
+      "roomType": "2ベッドルーム アパートメント",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "nonoteru-narita-20270101",
-      "hotelName": "ののてる成田",
       "areaId": "chiba",
-      "location": "千葉県成田市",
-      "roomType": "4人部屋　ガーデンビュー　共用バスルーム（シングルベッド4台）",
-      "planName": "フレキシブル＋朝食込み",
-      "priceTotal": 9000,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "breakfast",
-        "label": "朝食付き（宿泊料金に含まれます）"
-      },
       "cancellation": {
         "text": "2026年12月31日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-01-01",
         "checkout": "2027-01-02",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-01-01&checkout=2027-01-02&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:25:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、1部屋1泊の税込総額9,000円を確認（朝食付き（宿泊料金に含まれます）・2026年12月31日前までキャンセル無料）"
-    },
-    {
-      "id": "maru-inashiki-20270101",
-      "hotelName": "Maru稲敷",
-      "areaId": "ibaraki",
-      "location": "茨城県稲敷市",
-      "roomType": "4人部屋（シングルベッド2台・布団2組）",
-      "planName": "コスパ良し",
-      "priceTotal": 13500,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "返金不可"
-      },
-      "conditions": {
-        "checkin": "2027-01-01",
-        "checkout": "2027-01-02",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/marudao-fu.ja.html?checkin=2027-01-01&checkout=2027-01-02&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:25:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥13,500 税・手数料込」と表示され、1部屋1泊の税込総額13,500円を確認（素泊まり（食事なし）・返金不可）"
-    },
-    {
-      "id": "the-art-house-gallery-p-20270101",
-      "hotelName": "The Art House gallery P",
-      "areaId": "tokyo",
-      "location": "東京都文京区",
-      "roomType": "1ベッドルーム　アパートメント（シングルベッド6台・ダブルベッド1台）",
-      "planName": "コスパ良し",
-      "priceTotal": 14985,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "返金不可"
-      },
-      "conditions": {
-        "checkin": "2027-01-01",
-        "checkout": "2027-01-02",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/the-art-house-gallery-p.ja.html?checkin=2027-01-01&checkout=2027-01-02&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:25:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥14,985 税・手数料込」と表示され、1部屋1泊の税込総額14,985円を確認（素泊まり（食事なし）・返金不可）"
-    },
-    {
-      "id": "nonoteru-narita-20270108",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（2026年12月31日前までキャンセル無料）",
       "hotelName": "ののてる成田",
-      "areaId": "chiba",
+      "id": "nonoteru-narita-20270101",
       "location": "千葉県成田市",
-      "roomType": "4人部屋　ガーデンビュー　共用バスルーム（シングルベッド4台）",
-      "planName": "フレキシブル＋朝食込み",
-      "priceTotal": 9000,
-      "priceBasis": "perRoomStayTaxIncluded",
       "meal": {
         "code": "breakfast",
         "label": "朝食付き（宿泊料金に含まれます）"
       },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-01-01&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9000,
+      "roomType": "エコノミー　4人部屋　共用バスルーム",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "kanagawa",
+      "cancellation": {
+        "text": "2026年12月29日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-01",
+        "checkout": "2027-01-02",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,900 税・手数料込」と表示され、税込総額9,900円を確認（2026年12月29日前までキャンセル無料）",
+      "hotelName": "HOTEL I/S",
+      "id": "hotel-is-20270101",
+      "location": "神奈川県横浜市中区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/hoteruaiesu.ja.html?checkin=2027-01-01&checkout=2027-01-02&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9900,
+      "roomType": "クラシック　4人部屋",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "ibaraki",
+      "cancellation": {
+        "text": "返金不可"
+      },
+      "checkedAt": "2026-12-18T09:25:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-01",
+        "checkout": "2027-01-02",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥13,500 税・手数料込」と表示され、1部屋1泊の税込総額13,500円を確認（素泊まり（食事なし）・返金不可）",
+      "hotelName": "Maru稲敷",
+      "id": "maru-inashiki-20270101",
+      "location": "茨城県稲敷市",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "コスパ良し",
+      "planUrl": "https://www.booking.com/hotel/jp/marudao-fu.ja.html?checkin=2027-01-01&checkout=2027-01-02&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 13500,
+      "roomType": "4人部屋（シングルベッド2台・布団2組）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "tokyo",
+      "cancellation": {
+        "text": "返金不可"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-08",
+        "checkout": "2027-01-09",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥8,500 税・手数料込」と表示され、税込総額8,500円を確認（返金不可）（清掃料金は「込」の列挙に含まれ、合計表示も￥8,500 税・手数料込で一致することを再確認）",
+      "hotelName": "Ninja Inn 忍隠家 五反野",
+      "id": "ninja-inn-gotanno-20270108",
+      "location": "東京都足立区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "コスパ良し",
+      "planUrl": "https://www.booking.com/hotel/jp/ninja-inn-ren-yin-jia-wu-fan-ye.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 8500,
+      "roomType": "2ベッドルーム アパートメント",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "chiba",
       "cancellation": {
         "text": "2027年1月7日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-01-08",
         "checkout": "2027-01-09",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:25:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、1部屋1泊の税込総額9,000円を確認（朝食付き（宿泊料金に含まれます）・2027年1月7日前までキャンセル無料）"
-    },
-    {
-      "id": "kusatsu-guesthouse-gyoten-20270108",
-      "hotelName": "草津温泉 ゲストハウス暁天",
-      "areaId": "gunma",
-      "location": "群馬県草津町",
-      "roomType": "4人部屋　共用バスルーム（布団4組）",
-      "planName": "フレキシブル",
-      "priceTotal": 15000,
-      "priceBasis": "perRoomStayTaxIncluded",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（2027年1月7日前までキャンセル無料）",
+      "hotelName": "ののてる成田",
+      "id": "nonoteru-narita-20270108",
+      "location": "千葉県成田市",
       "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
+        "code": "breakfast",
+        "label": "朝食付き（宿泊料金に含まれます）"
       },
-      "cancellation": {
-        "text": "2027年1月1日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-01-08",
-        "checkout": "2027-01-09",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/cao-jin-wen-quan-min-bo-xiao-tian.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:25:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥15,000 税・手数料込」と表示され、1部屋1泊の税込総額15,000円を確認（素泊まり（食事なし）・2027年1月1日前までキャンセル無料）"
-    },
-    {
-      "id": "machiyado-motomachi-20270108",
-      "hotelName": "まちやど　Motomachi",
-      "areaId": "ibaraki",
-      "location": "茨城県大子町",
-      "roomType": "ファミリールーム（シングルベッド6台）",
       "planName": "フレキシブル",
-      "priceTotal": 11080,
+      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1&group_children=0",
       "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（朝食オプション￥1,000）"
-      },
-      "cancellation": {
-        "text": "2027年1月1日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-01-08",
-        "checkout": "2027-01-09",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/matiyado-motomachi.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:25:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥11,080 税・手数料込」と表示され、1部屋1泊の税込総額11,080円を確認（素泊まり（朝食オプション￥1,000）・2027年1月1日前までキャンセル無料）"
+      "priceTotal": 9000,
+      "roomType": "エコノミー　4人部屋　共用バスルーム",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "retrospect-stay-yokohama-03277v-20270108",
-      "hotelName": "RetroSpect Stay Yokohama - Vacation STAY 03277v",
       "areaId": "kanagawa",
-      "location": "神奈川県横浜市中区",
-      "roomType": "スタジオ　アパートメント（シングルベッド4台）",
-      "planName": "フレキシブル",
-      "priceTotal": 10321,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
       "cancellation": {
         "text": "2027年1月3日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-01-08",
         "checkout": "2027-01-09",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama-vacation-stay-03277v.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:25:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥10,321 税・手数料込」と表示され、1部屋1泊の税込総額10,321円を確認（素泊まり（食事なし）・2027年1月3日前までキャンセル無料）"
-    },
-    {
-      "id": "calm-kawagoe-rokkenmachi-20270108",
-      "hotelName": "Calm Kawagoe Rokkenmachi",
-      "areaId": "saitama",
-      "location": "埼玉県川越市",
-      "roomType": "2ベッドルーム　アパートメント（ダブルベッド2台）",
-      "planName": "コスパ良し",
-      "priceTotal": 12474,
-      "priceBasis": "perRoomStayTaxIncluded",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,641 税・手数料込」と表示され、税込総額9,641円を確認（2027年1月3日前までキャンセル無料）",
+      "hotelName": "RetroSpect Stay Yokohama - Vacation STAY 03277v",
+      "id": "retrospect-stay-yokohama-vacation-stay-20270108",
+      "location": "神奈川県横浜市中区",
       "meal": {
         "code": "none",
         "label": "素泊まり（食事なし）"
       },
-      "cancellation": {
-        "text": "返金不可"
-      },
-      "conditions": {
-        "checkin": "2027-01-08",
-        "checkout": "2027-01-09",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/calm-kawagoe-rokkenmachi.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:25:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥4,474 ＋税・手数料（￥8,000）」と表示され、1部屋1泊の税込総額12,474円を確認（素泊まり（食事なし）・返金不可）"
-    },
-    {
-      "id": "sky-villa-yugawara-20270108",
-      "hotelName": "Sky Villa 湯河原 オーシャンビュー個室 無料送迎 無料駐車場 シャワー24時間",
-      "areaId": "shizuoka-east",
-      "location": "神奈川県湯河原町",
-      "roomType": "ファミリールーム　ガーデンビュー（布団5組、人数:4）",
       "planName": "フレキシブル",
-      "priceTotal": 13000,
+      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama-vacation-stay-03277v.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1&group_children=0",
       "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（朝食￥600有料）"
-      },
-      "cancellation": {
-        "text": "2027年1月1日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-01-08",
-        "checkout": "2027-01-09",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:49:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,800 ＋税・手数料（￥1,200）込消費税/VAT10%」と表示され、1部屋1泊の税込総額13,000円を確認（素泊まり（朝食￥600有料）・2027年1月1日前までキャンセル無料）"
+      "priceTotal": 9641,
+      "roomType": "スタジオ",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "livemax-golf-tochigi-20270108",
-      "hotelName": "LiVEMAX ゴルフクラブ栃木",
       "areaId": "tochigi",
-      "location": "栃木県鹿沼市",
-      "roomType": "和洋室モダンルーム　禁煙（シングルベッド2台・布団2組）",
-      "planName": "フレキシブル",
-      "priceTotal": 10046,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
       "cancellation": {
         "text": "2027年1月7日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-18T09:25:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-01-08",
         "checkout": "2027-01-09",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/live-maxgoruhukurabuhoy-mu.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:25:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥10,046 税・手数料込」と表示され、1部屋1泊の税込総額10,046円を確認（素泊まり（食事なし）・2027年1月7日前までキャンセル無料）"
-    },
-    {
-      "id": "kohoku-apartment-20270108",
-      "hotelName": "Kohoku Apartment",
-      "areaId": "tokyo",
-      "location": "東京都足立区",
-      "roomType": "4人部屋（シングルベッド4台）",
-      "planName": "コスパ良し",
-      "priceTotal": 9329,
-      "priceBasis": "perRoomStayTaxIncluded",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥10,046 税・手数料込」と表示され、1部屋1泊の税込総額10,046円を確認（素泊まり（食事なし）・2027年1月7日前までキャンセル無料）",
+      "hotelName": "LiVEMAX ゴルフクラブ栃木",
+      "id": "livemax-golf-tochigi-20270108",
+      "location": "栃木県鹿沼市",
       "meal": {
         "code": "none",
         "label": "素泊まり（食事なし）"
       },
-      "cancellation": {
-        "text": "一部返金可"
-      },
-      "conditions": {
-        "checkin": "2027-01-08",
-        "checkout": "2027-01-09",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/kohoku-apartment.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:25:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥5,299 ＋税・手数料（￥4,030）」と表示され、1部屋1泊の税込総額9,329円を確認（素泊まり（食事なし）・一部返金可）"
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/live-maxgoruhukurabuhoy-mu.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 10046,
+      "roomType": "和洋室モダンルーム　禁煙（シングルベッド2台・布団2組）",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "nonoteru-narita-20270115",
-      "hotelName": "ののてる成田",
-      "areaId": "chiba",
-      "location": "千葉県成田市",
-      "roomType": "4人部屋　ガーデンビュー　共用バスルーム（シングルベッド4台）",
-      "planName": "フレキシブル＋朝食込み",
-      "priceTotal": 9000,
+      "areaId": "ibaraki",
+      "cancellation": {
+        "text": "2027年1月1日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-18T09:25:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-08",
+        "checkout": "2027-01-09",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥11,080 税・手数料込」と表示され、1部屋1泊の税込総額11,080円を確認（素泊まり（朝食オプション￥1,000）・2027年1月1日前までキャンセル無料）",
+      "hotelName": "まちやど　Motomachi",
+      "id": "machiyado-motomachi-20270108",
+      "location": "茨城県大子町",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（朝食オプション￥1,000）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/matiyado-motomachi.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 11080,
+      "roomType": "ファミリールーム（シングルベッド6台）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "shizuoka-east",
+      "cancellation": {
+        "text": "2027年1月1日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-08",
+        "checkout": "2027-01-09",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥10,880 ＋税・手数料（￥1,200）」と表示され、税込総額12,080円を確認（2027年1月1日前までキャンセル無料）",
+      "hotelName": "Sky Villa 湯河原 オーシャンビュー個室 無料送迎 無料駐車場 シャワー24時間",
+      "id": "sky-villa-yugawara-20270108",
+      "location": "神奈川県湯河原町",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（朝食￥600有料）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 12080,
+      "roomType": "ファミリールーム　ガーデンビュー",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "saitama",
+      "cancellation": {
+        "text": "返金不可"
+      },
+      "checkedAt": "2026-12-18T09:25:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-08",
+        "checkout": "2027-01-09",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥4,474 ＋税・手数料（￥8,000）」と表示され、1部屋1泊の税込総額12,474円を確認（素泊まり（食事なし）・返金不可）",
+      "hotelName": "Calm Kawagoe Rokkenmachi",
+      "id": "calm-kawagoe-rokkenmachi-20270108",
+      "location": "埼玉県川越市",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "コスパ良し",
+      "planUrl": "https://www.booking.com/hotel/jp/calm-kawagoe-rokkenmachi.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 12474,
+      "roomType": "2ベッドルーム　アパートメント（ダブルベッド2台）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "gunma",
+      "cancellation": {
+        "text": "2027年1月1日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-18T09:25:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-08",
+        "checkout": "2027-01-09",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥15,000 税・手数料込」と表示され、1部屋1泊の税込総額15,000円を確認（素泊まり（食事なし）・2027年1月1日前までキャンセル無料）",
+      "hotelName": "草津温泉 ゲストハウス暁天",
+      "id": "kusatsu-guesthouse-gyoten-20270108",
+      "location": "群馬県草津町",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/cao-jin-wen-quan-min-bo-xiao-tian.ja.html?checkin=2027-01-08&checkout=2027-01-09&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 15000,
+      "roomType": "4人部屋　共用バスルーム（布団4組）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "tokyo",
+      "cancellation": {
+        "text": "返金不可"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-15",
+        "checkout": "2027-01-16",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥8,500 税・手数料込」と表示され、税込総額8,500円を確認（返金不可）（清掃料金は「込」の列挙に含まれ、合計表示も￥8,500 税・手数料込で一致することを再確認）",
+      "hotelName": "Ninja Inn 忍隠家 五反野",
+      "id": "ninja-inn-gotanno-20270115",
+      "location": "東京都足立区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "コスパ良し",
+      "planUrl": "https://www.booking.com/hotel/jp/ninja-inn-ren-yin-jia-wu-fan-ye.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 8500,
+      "roomType": "2ベッドルーム アパートメント",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "chiba",
+      "cancellation": {
+        "text": "2027年1月14日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-15",
+        "checkout": "2027-01-16",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（2027年1月14日前までキャンセル無料）",
+      "hotelName": "ののてる成田",
+      "id": "nonoteru-narita-20270115",
+      "location": "千葉県成田市",
       "meal": {
         "code": "breakfast",
         "label": "朝食付き（宿泊料金に含まれます）"
       },
-      "cancellation": {
-        "text": "2027年1月14日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-01-15",
-        "checkout": "2027-01-16",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、1部屋1泊の税込総額9,000円を確認（朝食付き（宿泊料金に含まれます）・2027年1月14日前までキャンセル無料）"
-    },
-    {
-      "id": "prime-stay-1-20270115",
-      "hotelName": "Prime Stay1号館",
-      "areaId": "gunma",
-      "location": "群馬県嬬恋村",
-      "roomType": "2ベッドルーム　アパートメント（人数:4）",
       "planName": "フレキシブル",
-      "priceTotal": 14280,
+      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1&group_children=0",
       "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "2027年1月8日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-01-15",
-        "checkout": "2027-01-16",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/prime-stay1hao-guan.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥14,280 税・手数料込」と表示され、1部屋1泊の税込総額14,280円を確認（素泊まり（食事なし）・2027年1月8日前までキャンセル無料）"
+      "priceTotal": 9000,
+      "roomType": "エコノミー　4人部屋　共用バスルーム",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "yushima-gyoen-hitachi-20270115",
-      "hotelName": "湯島御苑日立店",
-      "areaId": "ibaraki",
-      "location": "茨城県日立市",
-      "roomType": "ツインルーム（ダブルベッド2台、人数:4）",
-      "planName": "キャンセル制限有",
-      "priceTotal": 12880,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "返金不可"
-      },
-      "conditions": {
-        "checkin": "2027-01-15",
-        "checkout": "2027-01-16",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/tang-dao-yu-yuan-ri-li-dian.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥12,880 税・手数料込」と表示され、1部屋1泊の税込総額12,880円を確認（素泊まり（食事なし）・返金不可）"
-    },
-    {
-      "id": "retrospect-stay-yokohama-03277v-20270115",
-      "hotelName": "RetroSpect Stay Yokohama - Vacation STAY 03277v",
       "areaId": "kanagawa",
-      "location": "神奈川県横浜市中区",
-      "roomType": "スタジオ　アパートメント（シングルベッド4台）",
-      "planName": "フレキシブル",
-      "priceTotal": 9695,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
       "cancellation": {
         "text": "2027年1月10日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-01-15",
         "checkout": "2027-01-16",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama-vacation-stay-03277v.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,695 税・手数料込」と表示され、1部屋1泊の税込総額9,695円を確認（素泊まり（食事なし）・2027年1月10日前までキャンセル無料）"
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,287 税・手数料込」と表示され、税込総額9,287円を確認（2027年1月10日前までキャンセル無料）",
+      "hotelName": "RetroSpect Stay Yokohama - Vacation STAY 03277v",
+      "id": "retrospect-stay-yokohama-vacation-stay-20270115",
+      "location": "神奈川県横浜市中区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama-vacation-stay-03277v.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9287,
+      "roomType": "スタジオ",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "condominium-agasankusu-20270115",
-      "hotelName": "コンドミニアム　アガサンクス",
-      "areaId": "saitama",
-      "location": "埼玉県久喜市",
-      "roomType": "ファミリールーム　共用バスルーム（シングルベッド3台・布団3組）",
-      "planName": "フレキシブル＋朝食込み",
-      "priceTotal": 14000,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "breakfast",
-        "label": "朝食付き（宿泊料金に含まれます）"
-      },
+      "areaId": "tochigi",
       "cancellation": {
         "text": "2027年1月14日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-18T09:35:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-01-15",
         "checkout": "2027-01-16",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/kondominiamu-agasankusu.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥14,000 ＋税（￥1,273）込消費税」と表示され、1部屋1泊の税込総額14,000円を確認（朝食付き（宿泊料金に含まれます）・2027年1月14日前までキャンセル無料）"
-    },
-    {
-      "id": "sky-villa-yugawara-20270115",
-      "hotelName": "Sky Villa 湯河原 オーシャンビュー個室 無料送迎 無料駐車場 シャワー24時間",
-      "areaId": "shizuoka-east",
-      "location": "神奈川県湯河原町",
-      "roomType": "ファミリールーム　ガーデンビュー（布団5組）",
-      "planName": "フレキシブル",
-      "priceTotal": 13000,
-      "priceBasis": "perRoomStayTaxIncluded",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,610 税・手数料込」と表示され、1部屋1泊の税込総額9,610円を確認（素泊まり（食事なし）・2027年1月14日前までキャンセル無料）",
+      "hotelName": "LiVEMAX ゴルフクラブ栃木",
+      "id": "livemax-golf-tochigi-20270115",
+      "location": "栃木県鹿沼市",
       "meal": {
         "code": "none",
-        "label": "素泊まり（朝食￥600有料）"
+        "label": "素泊まり（食事なし）"
       },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/live-maxgoruhukurabuhoy-mu.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9610,
+      "roomType": "和洋室モダンルーム　禁煙（シングルベッド2台・布団2組）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "shizuoka-east",
       "cancellation": {
         "text": "2027年1月8日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-01-15",
         "checkout": "2027-01-16",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:49:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,800 ＋税・手数料（￥1,200）込消費税/VAT10%」と表示され、1部屋1泊の税込総額13,000円を確認（素泊まり（朝食￥600有料）・2027年1月8日前までキャンセル無料）"
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥10,880 ＋税・手数料（￥1,200）」と表示され、税込総額12,080円を確認（2027年1月8日前までキャンセル無料）",
+      "hotelName": "Sky Villa 湯河原 オーシャンビュー個室 無料送迎 無料駐車場 シャワー24時間",
+      "id": "sky-villa-yugawara-20270115",
+      "location": "神奈川県湯河原町",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（朝食￥600有料）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 12080,
+      "roomType": "ファミリールーム　ガーデンビュー",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "livemax-golf-tochigi-20270115",
-      "hotelName": "LiVEMAX ゴルフクラブ栃木",
-      "areaId": "tochigi",
-      "location": "栃木県鹿沼市",
-      "roomType": "和洋室モダンルーム　禁煙（シングルベッド2台・布団2組）",
-      "planName": "フレキシブル",
-      "priceTotal": 9610,
-      "priceBasis": "perRoomStayTaxIncluded",
+      "areaId": "ibaraki",
+      "cancellation": {
+        "text": "返金不可"
+      },
+      "checkedAt": "2026-12-18T09:35:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-15",
+        "checkout": "2027-01-16",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥12,880 税・手数料込」と表示され、1部屋1泊の税込総額12,880円を確認（素泊まり（食事なし）・返金不可）",
+      "hotelName": "湯島御苑日立店",
+      "id": "yushima-gyoen-hitachi-20270115",
+      "location": "茨城県日立市",
       "meal": {
         "code": "none",
         "label": "素泊まり（食事なし）"
       },
+      "planName": "キャンセル制限有",
+      "planUrl": "https://www.booking.com/hotel/jp/tang-dao-yu-yuan-ri-li-dian.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 12880,
+      "roomType": "ツインルーム（ダブルベッド2台、人数:4）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "saitama",
       "cancellation": {
         "text": "2027年1月14日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-18T09:35:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-01-15",
         "checkout": "2027-01-16",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/live-maxgoruhukurabuhoy-mu.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,610 税・手数料込」と表示され、1部屋1泊の税込総額9,610円を確認（素泊まり（食事なし）・2027年1月14日前までキャンセル無料）"
-    },
-    {
-      "id": "quiet-tokyo-living-20270115",
-      "hotelName": "Quiet Tokyo Living",
-      "areaId": "tokyo",
-      "location": "東京都江戸川区",
-      "roomType": "1ベッドルーム　アパートメント（ダブルベッド1台・ソファベッド1台）",
-      "planName": "コスパ良し",
-      "priceTotal": 9000,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "返金不可"
-      },
-      "conditions": {
-        "checkin": "2027-01-15",
-        "checkout": "2027-01-16",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/quiet-tokyo-living.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、1部屋1泊の税込総額9,000円を確認（素泊まり（食事なし）・返金不可）"
-    },
-    {
-      "id": "nonoteru-narita-20270122",
-      "hotelName": "ののてる成田",
-      "areaId": "chiba",
-      "location": "千葉県成田市",
-      "roomType": "4人部屋　ガーデンビュー（シングルベッド4台）",
-      "planName": "フレキシブル＋朝食込み",
-      "priceTotal": 9000,
-      "priceBasis": "perRoomStayTaxIncluded",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥14,000 ＋税（￥1,273）込消費税」と表示され、1部屋1泊の税込総額14,000円を確認（朝食付き（宿泊料金に含まれます）・2027年1月14日前までキャンセル無料）",
+      "hotelName": "コンドミニアム　アガサンクス",
+      "id": "condominium-agasankusu-20270115",
+      "location": "埼玉県久喜市",
       "meal": {
         "code": "breakfast",
         "label": "朝食付き（宿泊料金に含まれます）"
       },
-      "cancellation": {
-        "text": "2027年1月21日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-01-22",
-        "checkout": "2027-01-23",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、1部屋1泊の税込総額9,000円を確認（朝食付き（宿泊料金に含まれます）・2027年1月21日前までキャンセル無料）"
+      "planName": "フレキシブル＋朝食込み",
+      "planUrl": "https://www.booking.com/hotel/jp/kondominiamu-agasankusu.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 14000,
+      "roomType": "ファミリールーム　共用バスルーム（シングルベッド3台・布団3組）",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "ease-takasaki-daimon-20270122",
-      "hotelName": "EASE-Takasaki-Daimon",
       "areaId": "gunma",
-      "location": "群馬県高崎市",
-      "roomType": "2ベッドルーム　アパートメント（人数:4）",
-      "planName": "フレキシブル",
-      "priceTotal": 11108,
-      "priceBasis": "perRoomStayTaxIncluded",
+      "cancellation": {
+        "text": "2027年1月8日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-18T09:35:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-15",
+        "checkout": "2027-01-16",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥14,280 税・手数料込」と表示され、1部屋1泊の税込総額14,280円を確認（素泊まり（食事なし）・2027年1月8日前までキャンセル無料）",
+      "hotelName": "Prime Stay1号館",
+      "id": "prime-stay-1-20270115",
+      "location": "群馬県嬬恋村",
       "meal": {
         "code": "none",
         "label": "素泊まり（食事なし）"
       },
-      "cancellation": {
-        "text": "2027年1月19日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-01-22",
-        "checkout": "2027-01-23",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/ease-takasaki-daimon.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,108 税・手数料込」と表示され、1部屋1泊の税込総額11,108円を確認（素泊まり（食事なし）・2027年1月19日前までキャンセル無料）"
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/prime-stay1hao-guan.ja.html?checkin=2027-01-15&checkout=2027-01-16&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 14280,
+      "roomType": "2ベッドルーム　アパートメント（人数:4）",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "machiyado-motomachi-20270122",
-      "hotelName": "まちやど　Motomachi",
-      "areaId": "ibaraki",
-      "location": "茨城県大子町",
-      "roomType": "ファミリールーム（シングルベッド6台）",
-      "planName": "キャンセル制限有",
-      "priceTotal": 9972,
+      "areaId": "tokyo",
+      "cancellation": {
+        "text": "一部返金可"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-22",
+        "checkout": "2027-01-23",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「税・手数料込、部屋数選択肢「1 (￥7,812)」」と表示され、税込総額7,812円を確認（一部返金可）",
+      "hotelName": "大島駅近で便利 独立浴室 シャワー トイレ完備 ミニキッチンと鍋類もあり簡単調理可 日用品充実 高速Wi-Fiとワークスペースあり 長期滞在にぴったり",
+      "id": "oshima-stay-20270122",
+      "location": "東京都江東区大島",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "コスパ良し",
+      "planUrl": "https://www.booking.com/hotel/jp/da-dao-hoteru.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1&group_children=0",
       "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 7812,
+      "roomType": "ファミリールーム　専用バスルーム付",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "chiba",
+      "cancellation": {
+        "text": "2027年1月21日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-22",
+        "checkout": "2027-01-23",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（2027年1月21日前までキャンセル無料）",
+      "hotelName": "ののてる成田",
+      "id": "nonoteru-narita-20270122",
+      "location": "千葉県成田市",
+      "meal": {
+        "code": "breakfast",
+        "label": "朝食付き（宿泊料金に含まれます）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9000,
+      "roomType": "エコノミー　4人部屋　共用バスルーム",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "tochigi",
+      "cancellation": {
+        "text": "2027年1月21日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-18T09:35:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-22",
+        "checkout": "2027-01-23",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,610 税・手数料込」と表示され、1部屋1泊の税込総額9,610円を確認（素泊まり（食事なし）・2027年1月21日前までキャンセル無料）",
+      "hotelName": "LiVEMAX ゴルフクラブ栃木",
+      "id": "livemax-golf-tochigi-20270122",
+      "location": "栃木県鹿沼市",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/live-maxgoruhukurabuhoy-mu.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9610,
+      "roomType": "和洋室モダンルーム　禁煙（シングルベッド2台・布団2組）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "ibaraki",
+      "cancellation": {
+        "text": "返金不可"
+      },
+      "checkedAt": "2026-12-18T09:35:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-22",
+        "checkout": "2027-01-23",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,972 税・手数料込」と表示され、1部屋1泊の税込総額9,972円を確認（素泊まり（朝食オプション￥1,000）・返金不可）",
+      "hotelName": "まちやど　Motomachi",
+      "id": "machiyado-motomachi-20270122",
+      "location": "茨城県大子町",
       "meal": {
         "code": "none",
         "label": "素泊まり（朝食オプション￥1,000）"
       },
-      "cancellation": {
-        "text": "返金不可"
-      },
-      "conditions": {
-        "checkin": "2027-01-22",
-        "checkout": "2027-01-23",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
+      "planName": "キャンセル制限有",
       "planUrl": "https://www.booking.com/hotel/jp/matiyado-motomachi.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,972 税・手数料込」と表示され、1部屋1泊の税込総額9,972円を確認（素泊まり（朝食オプション￥1,000）・返金不可）"
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9972,
+      "roomType": "ファミリールーム（シングルベッド6台）",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "hotel-is-20270122",
-      "hotelName": "HOTEL I/S",
       "areaId": "kanagawa",
+      "cancellation": {
+        "text": "2027年1月17日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-22",
+        "checkout": "2027-01-23",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥10,289 税・手数料込」と表示され、税込総額10,289円を確認（2027年1月17日前までキャンセル無料）",
+      "hotelName": "RetroSpect Stay Yokohama - Vacation STAY 03277v",
+      "id": "retrospect-stay-yokohama-vacation-stay-20270122",
       "location": "神奈川県横浜市中区",
-      "roomType": "ファミリールーム（ベッド4台）",
-      "planName": "フレキシブル",
-      "priceTotal": 6600,
-      "priceBasis": "perRoomStayTaxIncluded",
       "meal": {
         "code": "none",
         "label": "素泊まり（食事なし）"
       },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama-vacation-stay-03277v.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 10289,
+      "roomType": "スタジオ",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "gunma",
       "cancellation": {
         "text": "2027年1月19日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-18T09:35:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-01-22",
         "checkout": "2027-01-23",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/hoteruaiesu.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥6,600 税・手数料込」と表示され、1部屋1泊の税込総額6,600円を確認（素泊まり（食事なし）・2027年1月19日前までキャンセル無料）"
-    },
-    {
-      "id": "calm-kawagoe-rokkenmachi-20270122",
-      "hotelName": "Calm Kawagoe Rokkenmachi",
-      "areaId": "saitama",
-      "location": "埼玉県川越市",
-      "roomType": "2ベッドルーム　アパートメント（ダブルベッド2台）",
-      "planName": "コスパ良し",
-      "priceTotal": 12576,
-      "priceBasis": "perRoomStayTaxIncluded",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,108 税・手数料込」と表示され、1部屋1泊の税込総額11,108円を確認（素泊まり（食事なし）・2027年1月19日前までキャンセル無料）",
+      "hotelName": "EASE-Takasaki-Daimon",
+      "id": "ease-takasaki-daimon-20270122",
+      "location": "群馬県高崎市",
       "meal": {
         "code": "none",
         "label": "素泊まり（食事なし）"
       },
-      "cancellation": {
-        "text": "返金不可"
-      },
-      "conditions": {
-        "checkin": "2027-01-22",
-        "checkout": "2027-01-23",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/calm-kawagoe-rokkenmachi.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥4,576 ＋税・手数料（￥8,000）」と表示され、1部屋1泊の税込総額12,576円を確認（素泊まり（食事なし）・返金不可）"
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/ease-takasaki-daimon.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 11108,
+      "roomType": "2ベッドルーム　アパートメント（人数:4）",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "sky-villa-yugawara-20270122",
-      "hotelName": "Sky Villa 湯河原 オーシャンビュー個室 無料送迎 無料駐車場 シャワー24時間",
       "areaId": "shizuoka-east",
-      "location": "神奈川県湯河原町",
-      "roomType": "ファミリールーム　ガーデンビュー（布団5組）",
-      "planName": "フレキシブル",
-      "priceTotal": 13000,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（朝食￥600有料）"
-      },
       "cancellation": {
         "text": "2027年1月15日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-01-22",
         "checkout": "2027-01-23",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:49:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,800 ＋税・手数料（￥1,200）込消費税/VAT10%」と表示され、1部屋1泊の税込総額13,000円を確認（素泊まり（朝食￥600有料）・2027年1月15日前までキャンセル無料）"
-    },
-    {
-      "id": "livemax-golf-tochigi-20270122",
-      "hotelName": "LiVEMAX ゴルフクラブ栃木",
-      "areaId": "tochigi",
-      "location": "栃木県鹿沼市",
-      "roomType": "和洋室モダンルーム　禁煙（シングルベッド2台・布団2組）",
-      "planName": "フレキシブル",
-      "priceTotal": 9610,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "2027年1月21日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-01-22",
-        "checkout": "2027-01-23",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/live-maxgoruhukurabuhoy-mu.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,610 税・手数料込」と表示され、1部屋1泊の税込総額9,610円を確認（素泊まり（食事なし）・2027年1月21日前までキャンセル無料）"
-    },
-    {
-      "id": "reimi-mondo701-20270122",
-      "hotelName": "Reimi Mondo701",
-      "areaId": "tokyo",
-      "location": "東京都豊島区",
-      "roomType": "2ベッドルーム　アパートメント（キングベッド2台）",
-      "planName": "コスパ良し",
-      "priceTotal": 10000,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "返金不可"
-      },
-      "conditions": {
-        "checkin": "2027-01-22",
-        "checkout": "2027-01-23",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/reimi-mondo-701.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥10,000 税・手数料込」と表示され、1部屋1泊の税込総額10,000円を確認（素泊まり（食事なし）・返金不可）"
-    },
-    {
-      "id": "nonoteru-narita-20270129",
-      "hotelName": "ののてる成田",
-      "areaId": "chiba",
-      "location": "千葉県成田市",
-      "roomType": "4人部屋　ガーデンビュー（シングルベッド4台）",
-      "planName": "フレキシブル＋朝食込み",
-      "priceTotal": 9000,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "breakfast",
-        "label": "朝食付き（宿泊料金に含まれます）"
-      },
-      "cancellation": {
-        "text": "2027年1月28日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-01-29",
-        "checkout": "2027-01-30",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、1部屋1泊の税込総額9,000円を確認（朝食付き（宿泊料金に含まれます）・2027年1月28日前までキャンセル無料）"
-    },
-    {
-      "id": "ease-takasaki-daimon-20270129",
-      "hotelName": "EASE-Takasaki-Daimon",
-      "areaId": "gunma",
-      "location": "群馬県高崎市",
-      "roomType": "2ベッドルーム　アパートメント（人数:4）",
-      "planName": "フレキシブル",
-      "priceTotal": 11108,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "2027年1月26日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-01-29",
-        "checkout": "2027-01-30",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/ease-takasaki-daimon.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,108 税・手数料込」と表示され、1部屋1泊の税込総額11,108円を確認（素泊まり（食事なし）・2027年1月26日前までキャンセル無料）"
-    },
-    {
-      "id": "machiyado-motomachi-20270129",
-      "hotelName": "まちやど　Motomachi",
-      "areaId": "ibaraki",
-      "location": "茨城県大子町",
-      "roomType": "ファミリールーム（シングルベッド6台）",
-      "planName": "キャンセル制限有",
-      "priceTotal": 9972,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（朝食オプション￥1,000）"
-      },
-      "cancellation": {
-        "text": "返金不可"
-      },
-      "conditions": {
-        "checkin": "2027-01-29",
-        "checkout": "2027-01-30",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/matiyado-motomachi.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,972 税・手数料込」と表示され、1部屋1泊の税込総額9,972円を確認（素泊まり（朝食オプション￥1,000）・返金不可）"
-    },
-    {
-      "id": "hotel-is-20270129",
-      "hotelName": "HOTEL I/S",
-      "areaId": "kanagawa",
-      "location": "神奈川県横浜市中区",
-      "roomType": "ファミリールーム（ベッド4台）",
-      "planName": "フレキシブル",
-      "priceTotal": 7700,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "2027年1月26日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-01-29",
-        "checkout": "2027-01-30",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/hoteruaiesu.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥7,700 税・手数料込」と表示され、1部屋1泊の税込総額7,700円を確認（素泊まり（食事なし）・2027年1月26日前までキャンセル無料）"
-    },
-    {
-      "id": "calm-kawagoe-rokkenmachi-20270129",
-      "hotelName": "Calm Kawagoe Rokkenmachi",
-      "areaId": "saitama",
-      "location": "埼玉県川越市",
-      "roomType": "2ベッドルーム　アパートメント（ダブルベッド2台）",
-      "planName": "コスパ良し",
-      "priceTotal": 12981,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "返金不可"
-      },
-      "conditions": {
-        "checkin": "2027-01-29",
-        "checkout": "2027-01-30",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/calm-kawagoe-rokkenmachi.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥4,981 ＋税・手数料（￥8,000）」と表示され、1部屋1泊の税込総額12,981円を確認（素泊まり（食事なし）・返金不可）"
-    },
-    {
-      "id": "sky-villa-yugawara-20270129",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥10,880 ＋税・手数料（￥1,200）」と表示され、税込総額12,080円を確認（2027年1月15日前までキャンセル無料）",
       "hotelName": "Sky Villa 湯河原 オーシャンビュー個室 無料送迎 無料駐車場 シャワー24時間",
-      "areaId": "shizuoka-east",
+      "id": "sky-villa-yugawara-20270122",
       "location": "神奈川県湯河原町",
-      "roomType": "ファミリールーム　ガーデンビュー（布団5組）",
-      "planName": "フレキシブル",
-      "priceTotal": 13000,
-      "priceBasis": "perRoomStayTaxIncluded",
       "meal": {
         "code": "none",
         "label": "素泊まり（朝食￥600有料）"
       },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 12080,
+      "roomType": "ファミリールーム　ガーデンビュー",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "saitama",
+      "cancellation": {
+        "text": "返金不可"
+      },
+      "checkedAt": "2026-12-18T09:35:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-22",
+        "checkout": "2027-01-23",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥4,576 ＋税・手数料（￥8,000）」と表示され、1部屋1泊の税込総額12,576円を確認（素泊まり（食事なし）・返金不可）",
+      "hotelName": "Calm Kawagoe Rokkenmachi",
+      "id": "calm-kawagoe-rokkenmachi-20270122",
+      "location": "埼玉県川越市",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "コスパ良し",
+      "planUrl": "https://www.booking.com/hotel/jp/calm-kawagoe-rokkenmachi.ja.html?checkin=2027-01-22&checkout=2027-01-23&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 12576,
+      "roomType": "2ベッドルーム　アパートメント（ダブルベッド2台）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "chiba",
+      "cancellation": {
+        "text": "2027年1月28日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-29",
+        "checkout": "2027-01-30",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥5,644 税・手数料込」と表示され、税込総額5,644円を確認（2027年1月28日前までキャンセル無料）（二段ベッドのベッド4台・人数: 4表示）",
+      "hotelName": "ドライブイン一宮",
+      "id": "drive-in-ichinomiya-20270129",
+      "location": "千葉県一宮町",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/drive-in-ichinomiya-motel-ichinomiya.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 5644,
+      "roomType": "提携会社による提供プラン",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "tokyo",
+      "cancellation": {
+        "text": "2026年12月30日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-29",
+        "checkout": "2027-01-30",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥8,500 税・手数料込」と表示され、税込総額8,500円を確認（2026年12月30日前までキャンセル無料）（清掃料金は「込」の列挙に含まれ、合計表示も￥8,500 税・手数料込で一致することを再確認）",
+      "hotelName": "Ninja Inn 忍隠家 五反野",
+      "id": "ninja-inn-gotanno-20270129",
+      "location": "東京都足立区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/ninja-inn-ren-yin-jia-wu-fan-ye.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 8500,
+      "roomType": "2ベッドルーム アパートメント",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "tochigi",
+      "cancellation": {
+        "text": "2027年1月28日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-18T09:35:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-29",
+        "checkout": "2027-01-30",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,610 税・手数料込」と表示され、1部屋1泊の税込総額9,610円を確認（素泊まり（食事なし）・2027年1月28日前までキャンセル無料）",
+      "hotelName": "LiVEMAX ゴルフクラブ栃木",
+      "id": "livemax-golf-tochigi-20270129",
+      "location": "栃木県鹿沼市",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/live-maxgoruhukurabuhoy-mu.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9610,
+      "roomType": "和洋室モダンルーム　禁煙（シングルベッド2台・布団2組）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "ibaraki",
+      "cancellation": {
+        "text": "返金不可"
+      },
+      "checkedAt": "2026-12-18T09:35:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-29",
+        "checkout": "2027-01-30",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,972 税・手数料込」と表示され、1部屋1泊の税込総額9,972円を確認（素泊まり（朝食オプション￥1,000）・返金不可）",
+      "hotelName": "まちやど　Motomachi",
+      "id": "machiyado-motomachi-20270129",
+      "location": "茨城県大子町",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（朝食オプション￥1,000）"
+      },
+      "planName": "キャンセル制限有",
+      "planUrl": "https://www.booking.com/hotel/jp/matiyado-motomachi.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9972,
+      "roomType": "ファミリールーム（シングルベッド6台）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "kanagawa",
+      "cancellation": {
+        "text": "2027年1月24日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-29",
+        "checkout": "2027-01-30",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥10,894 税・手数料込」と表示され、税込総額10,894円を確認（2027年1月24日前までキャンセル無料）",
+      "hotelName": "RetroSpect Stay Yokohama - Vacation STAY 03277v",
+      "id": "retrospect-stay-yokohama-vacation-stay-20270129",
+      "location": "神奈川県横浜市中区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/retrospect-stay-yokohama-vacation-stay-03277v.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 10894,
+      "roomType": "スタジオ",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "gunma",
+      "cancellation": {
+        "text": "2027年1月26日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-18T09:35:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-29",
+        "checkout": "2027-01-30",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,108 税・手数料込」と表示され、1部屋1泊の税込総額11,108円を確認（素泊まり（食事なし）・2027年1月26日前までキャンセル無料）",
+      "hotelName": "EASE-Takasaki-Daimon",
+      "id": "ease-takasaki-daimon-20270129",
+      "location": "群馬県高崎市",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/ease-takasaki-daimon.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 11108,
+      "roomType": "2ベッドルーム　アパートメント（人数:4）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "shizuoka-east",
       "cancellation": {
         "text": "2027年1月22日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-01-29",
         "checkout": "2027-01-30",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:49:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,800 ＋税・手数料（￥1,200）込消費税/VAT10%」と表示され、1部屋1泊の税込総額13,000円を確認（素泊まり（朝食￥600有料）・2027年1月22日前までキャンセル無料）"
-    },
-    {
-      "id": "livemax-golf-tochigi-20270129",
-      "hotelName": "LiVEMAX ゴルフクラブ栃木",
-      "areaId": "tochigi",
-      "location": "栃木県鹿沼市",
-      "roomType": "和洋室モダンルーム　禁煙（シングルベッド2台・布団2組）",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥10,880 ＋税・手数料（￥1,200）」と表示され、税込総額12,080円を確認（2027年1月22日前までキャンセル無料）",
+      "hotelName": "Sky Villa 湯河原 オーシャンビュー個室 無料送迎 無料駐車場 シャワー24時間",
+      "id": "sky-villa-yugawara-20270129",
+      "location": "神奈川県湯河原町",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（朝食￥600有料）"
+      },
       "planName": "フレキシブル",
-      "priceTotal": 9610,
+      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1&group_children=0",
       "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 12080,
+      "roomType": "ファミリールーム　ガーデンビュー",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "saitama",
+      "cancellation": {
+        "text": "返金不可"
+      },
+      "checkedAt": "2026-12-18T09:35:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-01-29",
+        "checkout": "2027-01-30",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥4,981 ＋税・手数料（￥8,000）」と表示され、1部屋1泊の税込総額12,981円を確認（素泊まり（食事なし）・返金不可）",
+      "hotelName": "Calm Kawagoe Rokkenmachi",
+      "id": "calm-kawagoe-rokkenmachi-20270129",
+      "location": "埼玉県川越市",
       "meal": {
         "code": "none",
         "label": "素泊まり（食事なし）"
       },
-      "cancellation": {
-        "text": "2027年1月28日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-01-29",
-        "checkout": "2027-01-30",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/live-maxgoruhukurabuhoy-mu.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,610 税・手数料込」と表示され、1部屋1泊の税込総額9,610円を確認（素泊まり（食事なし）・2027年1月28日前までキャンセル無料）"
-    },
-    {
-      "id": "kohoku-apartment-20270129",
-      "hotelName": "Kohoku Apartment",
-      "areaId": "tokyo",
-      "location": "東京都足立区",
-      "roomType": "4人部屋（シングルベッド4台）",
       "planName": "コスパ良し",
-      "priceTotal": 9329,
+      "planUrl": "https://www.booking.com/hotel/jp/calm-kawagoe-rokkenmachi.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
       "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 12981,
+      "roomType": "2ベッドルーム　アパートメント（ダブルベッド2台）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "tokyo",
+      "cancellation": {
+        "text": "2027年1月6日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-05",
+        "checkout": "2027-02-06",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥8,500 税・手数料込」と表示され、税込総額8,500円を確認（2027年1月6日前までキャンセル無料）（清掃料金は「込」の列挙に含まれ、合計表示も￥8,500 税・手数料込で一致することを再確認）",
+      "hotelName": "Ninja Inn 忍隠家 五反野",
+      "id": "ninja-inn-gotanno-20270205",
+      "location": "東京都足立区",
       "meal": {
         "code": "none",
         "label": "素泊まり（食事なし）"
       },
-      "cancellation": {
-        "text": "一部返金可"
-      },
-      "conditions": {
-        "checkin": "2027-01-29",
-        "checkout": "2027-01-30",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/kohoku-apartment.ja.html?checkin=2027-01-29&checkout=2027-01-30&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:35:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥5,299 ＋税・手数料（￥4,030）」と表示され、1部屋1泊の税込総額9,329円を確認（素泊まり（食事なし）・一部返金可）"
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/ninja-inn-ren-yin-jia-wu-fan-ye.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 8500,
+      "roomType": "2ベッドルーム アパートメント",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "nonoteru-narita-20270205",
-      "hotelName": "ののてる成田",
       "areaId": "chiba",
+      "cancellation": {
+        "text": "2027年2月4日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-05",
+        "checkout": "2027-02-06",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（2027年2月4日前までキャンセル無料）",
+      "hotelName": "ののてる成田",
+      "id": "nonoteru-narita-20270205",
       "location": "千葉県成田市",
-      "roomType": "4人部屋　ガーデンビュー　共用バスルーム（シングルベッド4台）",
-      "planName": "フレキシブル＋朝食込み",
-      "priceTotal": 9000,
-      "priceBasis": "perRoomStayTaxIncluded",
       "meal": {
         "code": "breakfast",
         "label": "朝食付き（宿泊料金に含まれます）"
       },
-      "cancellation": {
-        "text": "2027年2月4日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-02-05",
-        "checkout": "2027-02-06",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、1部屋1泊の税込総額9,000円を確認（朝食付き（宿泊料金に含まれます）・2027年2月4日前までキャンセル無料）"
-    },
-    {
-      "id": "livemax-numata-grande-20270205",
-      "hotelName": "ホテルリブマックス 沼田 Grande",
-      "areaId": "gunma",
-      "location": "群馬県沼田市",
-      "roomType": "Japanese Style Room with 17.5 Tatami - Non Smoking（布団6組）",
       "planName": "フレキシブル",
-      "priceTotal": 14851,
+      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1&group_children=0",
       "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "2027年2月3日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-02-05",
-        "checkout": "2027-02-06",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/hoteruribumatukusuzhao-tian-grande.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥14,851 税・手数料込」と表示され、1部屋1泊の税込総額14,851円を確認（素泊まり（食事なし）・2027年2月3日前までキャンセル無料）"
+      "priceTotal": 9000,
+      "roomType": "エコノミー　4人部屋　共用バスルーム",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "machiyado-motomachi-20270205",
-      "hotelName": "まちやど　Motomachi",
       "areaId": "ibaraki",
+      "cancellation": {
+        "text": "返金不可"
+      },
+      "checkedAt": "2026-12-18T09:45:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-05",
+        "checkout": "2027-02-06",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,972 税・手数料込」と表示され、1部屋1泊の税込総額9,972円を確認（素泊まり（朝食オプション￥1,000）・返金不可）",
+      "hotelName": "まちやど　Motomachi",
+      "id": "machiyado-motomachi-20270205",
       "location": "茨城県大子町",
-      "roomType": "ファミリールーム（シングルベッド6台）",
-      "planName": "キャンセル制限有",
-      "priceTotal": 9972,
-      "priceBasis": "perRoomStayTaxIncluded",
       "meal": {
         "code": "none",
         "label": "素泊まり（朝食オプション￥1,000）"
       },
-      "cancellation": {
-        "text": "返金不可"
-      },
-      "conditions": {
-        "checkin": "2027-02-05",
-        "checkout": "2027-02-06",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
+      "planName": "キャンセル制限有",
       "planUrl": "https://www.booking.com/hotel/jp/matiyado-motomachi.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,972 税・手数料込」と表示され、1部屋1泊の税込総額9,972円を確認（素泊まり（朝食オプション￥1,000）・返金不可）"
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9972,
+      "roomType": "ファミリールーム（シングルベッド6台）",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "hotel-is-20270205",
-      "hotelName": "HOTEL I/S",
       "areaId": "kanagawa",
-      "location": "神奈川県横浜市中区",
-      "roomType": "ファミリールーム（ベッド4台）",
-      "planName": "フレキシブル",
-      "priceTotal": 7700,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
       "cancellation": {
         "text": "2027年2月2日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-02-05",
         "checkout": "2027-02-06",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/hoteruaiesu.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥7,700 税・手数料込」と表示され、1部屋1泊の税込総額7,700円を確認（素泊まり（食事なし）・2027年2月2日前までキャンセル無料）"
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥10,900 税・手数料込」と表示され、税込総額10,900円を確認（2027年2月2日前までキャンセル無料）",
+      "hotelName": "旅心飯店",
+      "id": "ryushin-hanten-20270205",
+      "location": "神奈川県鎌倉市",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/lu-xin-fan-dian.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 10900,
+      "roomType": "ファミリールーム",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "condominium-agasankusu-20270205",
-      "hotelName": "コンドミニアム　アガサンクス",
-      "areaId": "saitama",
-      "location": "埼玉県久喜市",
-      "roomType": "ファミリールーム　共用バスルーム（シングルベッド3台・布団3組）",
-      "planName": "フレキシブル＋朝食込み",
-      "priceTotal": 14000,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "breakfast",
-        "label": "朝食付き（宿泊料金に含まれます）"
+      "areaId": "tochigi",
+      "cancellation": {
+        "text": "2027年1月29日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-18T09:45:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-05",
+        "checkout": "2027-02-06",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥12,000 税・手数料込」と表示され、1部屋1泊の税込総額12,000円を確認（素泊まり（食事なし）・2027年1月29日前までキャンセル無料）",
+      "hotelName": "奥日光湯元温泉 山の宿",
+      "id": "okunikko-yumoto-yamano-yado-20270205",
+      "location": "栃木県日光市",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/ao-ri-guang-tang-yuan-wen-quan-shan-nosu.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 12000,
+      "roomType": "和室（布団4組、人数:4）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "shizuoka-east",
+      "cancellation": {
+        "text": "2027年1月29日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-05",
+        "checkout": "2027-02-06",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,800 ＋税・手数料（￥1,200）」と表示され、税込総額13,000円を確認（2027年1月29日前までキャンセル無料）",
+      "hotelName": "Sky Villa 湯河原 オーシャンビュー個室 無料送迎 無料駐車場 シャワー24時間",
+      "id": "sky-villa-yugawara-20270205",
+      "location": "神奈川県湯河原町",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（朝食￥600有料）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 13000,
+      "roomType": "ファミリールーム　ガーデンビュー",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "saitama",
       "cancellation": {
         "text": "2027年2月4日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-18T09:45:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-02-05",
         "checkout": "2027-02-06",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/kondominiamu-agasankusu.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥14,000 ＋税（￥1,273）込消費税」と表示され、1部屋1泊の税込総額14,000円を確認（朝食付き（宿泊料金に含まれます）・2027年2月4日前までキャンセル無料）"
-    },
-    {
-      "id": "sky-villa-yugawara-20270205",
-      "hotelName": "Sky Villa 湯河原 オーシャンビュー個室 無料送迎 無料駐車場 シャワー24時間",
-      "areaId": "shizuoka-east",
-      "location": "神奈川県湯河原町",
-      "roomType": "ファミリールーム　ガーデンビュー（布団5組）",
-      "planName": "フレキシブル",
-      "priceTotal": 13000,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（朝食￥600有料）"
-      },
-      "cancellation": {
-        "text": "2027年1月29日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-02-05",
-        "checkout": "2027-02-06",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,800 ＋税・手数料（￥1,200）」と表示され、1部屋1泊の税込総額13,000円を確認（素泊まり（朝食￥600有料）・2027年1月29日前までキャンセル無料）"
-    },
-    {
-      "id": "okunikko-yumoto-yamano-yado-20270205",
-      "hotelName": "奥日光湯元温泉 山の宿",
-      "areaId": "tochigi",
-      "location": "栃木県日光市",
-      "roomType": "和室（布団4組、人数:4）",
-      "planName": "フレキシブル",
-      "priceTotal": 12000,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "2027年1月29日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-02-05",
-        "checkout": "2027-02-06",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/ao-ri-guang-tang-yuan-wen-quan-shan-nosu.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥12,000 税・手数料込」と表示され、1部屋1泊の税込総額12,000円を確認（素泊まり（食事なし）・2027年1月29日前までキャンセル無料）"
-    },
-    {
-      "id": "kohoku-apartment-20270205",
-      "hotelName": "Kohoku Apartment",
-      "areaId": "tokyo",
-      "location": "東京都足立区",
-      "roomType": "4人部屋（シングルベッド4台）",
-      "planName": "コスパ良し",
-      "priceTotal": 10596,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "一部返金可"
-      },
-      "conditions": {
-        "checkin": "2027-02-05",
-        "checkout": "2027-02-06",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/kohoku-apartment.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥6,451 ＋税・手数料（￥4,145）」と表示され、1部屋1泊の税込総額10,596円を確認（素泊まり（食事なし）・一部返金可）"
-    },
-    {
-      "id": "nonoteru-narita-20270212",
-      "hotelName": "ののてる成田",
-      "areaId": "chiba",
-      "location": "千葉県成田市",
-      "roomType": "4人部屋　ガーデンビュー（シングルベッド4台）",
-      "planName": "フレキシブル＋朝食込み",
-      "priceTotal": 9000,
-      "priceBasis": "perRoomStayTaxIncluded",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥14,000 ＋税（￥1,273）込消費税」と表示され、1部屋1泊の税込総額14,000円を確認（朝食付き（宿泊料金に含まれます）・2027年2月4日前までキャンセル無料）",
+      "hotelName": "コンドミニアム　アガサンクス",
+      "id": "condominium-agasankusu-20270205",
+      "location": "埼玉県久喜市",
       "meal": {
         "code": "breakfast",
         "label": "朝食付き（宿泊料金に含まれます）"
       },
-      "cancellation": {
-        "text": "2027年2月11日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-02-12",
-        "checkout": "2027-02-13",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊 税・手数料込」「料金 ￥9,000 税・手数料込」と表示され、1部屋1泊の税込総額9,000円を確認（朝食付き（宿泊料金に含まれます）・2027年2月11日前までキャンセル無料）"
+      "planName": "フレキシブル＋朝食込み",
+      "planUrl": "https://www.booking.com/hotel/jp/kondominiamu-agasankusu.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 14000,
+      "roomType": "ファミリールーム　共用バスルーム（シングルベッド3台・布団3組）",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "ease-takasaki-daimon-20270212",
-      "hotelName": "EASE-Takasaki-Daimon",
       "areaId": "gunma",
-      "location": "群馬県高崎市",
-      "roomType": "2ベッドルーム　アパートメント（人数:4）",
-      "planName": "フレキシブル",
-      "priceTotal": 11108,
-      "priceBasis": "perRoomStayTaxIncluded",
+      "cancellation": {
+        "text": "2027年2月3日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-18T09:45:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-05",
+        "checkout": "2027-02-06",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥14,851 税・手数料込」と表示され、1部屋1泊の税込総額14,851円を確認（素泊まり（食事なし）・2027年2月3日前までキャンセル無料）",
+      "hotelName": "ホテルリブマックス 沼田 Grande",
+      "id": "livemax-numata-grande-20270205",
+      "location": "群馬県沼田市",
       "meal": {
         "code": "none",
         "label": "素泊まり（食事なし）"
       },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/hoteruribumatukusuzhao-tian-grande.ja.html?checkin=2027-02-05&checkout=2027-02-06&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 14851,
+      "roomType": "Japanese Style Room with 17.5 Tatami - Non Smoking（布団6組）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "kanagawa",
       "cancellation": {
         "text": "2027年2月9日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-02-12",
         "checkout": "2027-02-13",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/ease-takasaki-daimon.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,108 税・手数料込」と表示され、1部屋1泊の税込総額11,108円を確認（素泊まり（食事なし）・2027年2月9日前までキャンセル無料）"
-    },
-    {
-      "id": "maru-inashiki-20270212",
-      "hotelName": "Maru稲敷",
-      "areaId": "ibaraki",
-      "location": "茨城県稲敷市",
-      "roomType": "4人部屋（シングルベッド2台・布団2組）",
-      "planName": "コスパ良し",
-      "priceTotal": 13500,
-      "priceBasis": "perRoomStayTaxIncluded",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥7,700 税・手数料込」と表示され、税込総額7,700円を確認（2027年2月9日前までキャンセル無料）",
+      "hotelName": "HOTEL I/S",
+      "id": "hotel-is-20270212",
+      "location": "神奈川県横浜市中区",
       "meal": {
         "code": "none",
         "label": "素泊まり（食事なし）"
       },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/hoteruaiesu.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 7700,
+      "roomType": "クラシック　4人部屋",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "tokyo",
+      "cancellation": {
+        "text": "2027年1月13日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-12",
+        "checkout": "2027-02-13",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥8,500 税・手数料込」と表示され、税込総額8,500円を確認（2027年1月13日前までキャンセル無料）（清掃料金は「込」の列挙に含まれ、合計表示も￥8,500 税・手数料込で一致することを再確認）",
+      "hotelName": "Ninja Inn 忍隠家 五反野",
+      "id": "ninja-inn-gotanno-20270212",
+      "location": "東京都足立区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/ninja-inn-ren-yin-jia-wu-fan-ye.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 8500,
+      "roomType": "2ベッドルーム アパートメント",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "chiba",
+      "cancellation": {
+        "text": "2027年2月11日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-12",
+        "checkout": "2027-02-13",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（2027年2月11日前までキャンセル無料）",
+      "hotelName": "ののてる成田",
+      "id": "nonoteru-narita-20270212",
+      "location": "千葉県成田市",
+      "meal": {
+        "code": "breakfast",
+        "label": "朝食付き（宿泊料金に含まれます）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9000,
+      "roomType": "エコノミー　4人部屋　共用バスルーム",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "gunma",
+      "cancellation": {
+        "text": "2027年2月9日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-18T09:45:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-12",
+        "checkout": "2027-02-13",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,108 税・手数料込」と表示され、1部屋1泊の税込総額11,108円を確認（素泊まり（食事なし）・2027年2月9日前までキャンセル無料）",
+      "hotelName": "EASE-Takasaki-Daimon",
+      "id": "ease-takasaki-daimon-20270212",
+      "location": "群馬県高崎市",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/ease-takasaki-daimon.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 11108,
+      "roomType": "2ベッドルーム　アパートメント（人数:4）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "tochigi",
+      "cancellation": {
+        "text": "2027年2月5日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-18T09:45:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-12",
+        "checkout": "2027-02-13",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥12,000 税・手数料込」と表示され、1部屋1泊の税込総額12,000円を確認（素泊まり（食事なし）・2027年2月5日前までキャンセル無料）",
+      "hotelName": "奥日光湯元温泉 山の宿",
+      "id": "okunikko-yumoto-yamano-yado-20270212",
+      "location": "栃木県日光市",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/ao-ri-guang-tang-yuan-wen-quan-shan-nosu.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 12000,
+      "roomType": "和室（布団4組、人数:4）",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "shizuoka-east",
+      "cancellation": {
+        "text": "2027年2月5日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-12",
+        "checkout": "2027-02-13",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,800 ＋税・手数料（￥1,200）」と表示され、税込総額13,000円を確認（2027年2月5日前までキャンセル無料）",
+      "hotelName": "Sky Villa 湯河原 オーシャンビュー個室 無料送迎 無料駐車場 シャワー24時間",
+      "id": "sky-villa-yugawara-20270212",
+      "location": "神奈川県湯河原町",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（朝食￥600有料）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 13000,
+      "roomType": "ファミリールーム　ガーデンビュー",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "ibaraki",
       "cancellation": {
         "text": "返金不可"
       },
+      "checkedAt": "2026-12-18T09:45:00+09:00",
       "conditions": {
+        "adults": 4,
         "checkin": "2027-02-12",
         "checkout": "2027-02-13",
-        "adults": 4,
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/marudao-fu.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥13,500 税・手数料込」と表示され、1部屋1泊の税込総額13,500円を確認（素泊まり（食事なし）・返金不可）"
-    },
-    {
-      "id": "hotel-is-20270212",
-      "hotelName": "HOTEL I/S",
-      "areaId": "kanagawa",
-      "location": "神奈川県横浜市中区",
-      "roomType": "クラシック4人部屋（二段ベッド2台）",
-      "planName": "フレキシブル",
-      "priceTotal": 7700,
-      "priceBasis": "perRoomStayTaxIncluded",
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥13,500 税・手数料込」と表示され、1部屋1泊の税込総額13,500円を確認（素泊まり（食事なし）・返金不可）",
+      "hotelName": "Maru稲敷",
+      "id": "maru-inashiki-20270212",
+      "location": "茨城県稲敷市",
       "meal": {
         "code": "none",
         "label": "素泊まり（食事なし）"
       },
-      "cancellation": {
-        "text": "2027年2月9日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-02-12",
-        "checkout": "2027-02-13",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/hoteruaiesu.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥7,700 税・手数料込」と表示され、1部屋1泊の税込総額7,700円を確認（素泊まり（食事なし）・2027年2月9日前までキャンセル無料）"
+      "planName": "コスパ良し",
+      "planUrl": "https://www.booking.com/hotel/jp/marudao-fu.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 13500,
+      "roomType": "4人部屋（シングルベッド2台・布団2組）",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "condominium-agasankusu-20270212",
-      "hotelName": "コンドミニアム　アガサンクス",
       "areaId": "saitama",
+      "cancellation": {
+        "text": "2027年2月11日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-18T09:45:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-12",
+        "checkout": "2027-02-13",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥14,000 ＋税（￥1,273）込消費税」と表示され、1部屋1泊の税込総額14,000円を確認（朝食付き（宿泊料金に含まれます）・2027年2月11日前までキャンセル無料）",
+      "hotelName": "コンドミニアム　アガサンクス",
+      "id": "condominium-agasankusu-20270212",
       "location": "埼玉県久喜市",
-      "roomType": "ファミリールーム　共用バスルーム（シングルベッド3台・布団3組）",
-      "planName": "フレキシブル＋朝食込み",
-      "priceTotal": 14000,
-      "priceBasis": "perRoomStayTaxIncluded",
       "meal": {
         "code": "breakfast",
         "label": "朝食付き（宿泊料金に含まれます）"
       },
-      "cancellation": {
-        "text": "2027年2月11日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-02-12",
-        "checkout": "2027-02-13",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
+      "planName": "フレキシブル＋朝食込み",
       "planUrl": "https://www.booking.com/hotel/jp/kondominiamu-agasankusu.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥14,000 ＋税（￥1,273）込消費税」と表示され、1部屋1泊の税込総額14,000円を確認（朝食付き（宿泊料金に含まれます）・2027年2月11日前までキャンセル無料）"
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 14000,
+      "roomType": "ファミリールーム　共用バスルーム（シングルベッド3台・布団3組）",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "sky-villa-yugawara-20270212",
-      "hotelName": "Sky Villa 湯河原 オーシャンビュー個室 無料送迎 無料駐車場 シャワー24時間",
-      "areaId": "shizuoka-east",
-      "location": "神奈川県湯河原町",
-      "roomType": "ファミリールーム　ガーデンビュー（布団5組）",
-      "planName": "フレキシブル",
-      "priceTotal": 13000,
+      "areaId": "chiba",
+      "cancellation": {
+        "text": "2027年2月18日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-19",
+        "checkout": "2027-02-20",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥5,419 税・手数料込」と表示され、税込総額5,419円を確認（2027年2月18日前までキャンセル無料）（二段ベッドのベッド4台・人数: 4表示）",
+      "hotelName": "ドライブイン一宮",
+      "id": "drive-in-ichinomiya-20270219",
+      "location": "千葉県一宮町",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "（プラン名なし）",
+      "planUrl": "https://www.booking.com/hotel/jp/drive-in-ichinomiya-motel-ichinomiya.ja.html?checkin=2027-02-19&checkout=2027-02-20&group_adults=4&no_rooms=1&group_children=0",
       "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 5419,
+      "roomType": "提携会社による提供プラン",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "kanagawa",
+      "cancellation": {
+        "text": "2027年2月16日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-19",
+        "checkout": "2027-02-20",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥7,700 税・手数料込」と表示され、税込総額7,700円を確認（2027年2月16日前までキャンセル無料）",
+      "hotelName": "HOTEL I/S",
+      "id": "hotel-is-20270219",
+      "location": "神奈川県横浜市中区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/hoteruaiesu.ja.html?checkin=2027-02-19&checkout=2027-02-20&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 7700,
+      "roomType": "4人部屋　バスタブ付",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "tokyo",
+      "cancellation": {
+        "text": "2027年1月20日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-19",
+        "checkout": "2027-02-20",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥8,500 税・手数料込」と表示され、税込総額8,500円を確認（2027年1月20日前までキャンセル無料）（清掃料金は「込」の列挙に含まれ、合計表示も￥8,500 税・手数料込で一致することを再確認）",
+      "hotelName": "Ninja Inn 忍隠家 五反野",
+      "id": "ninja-inn-gotanno-20270219",
+      "location": "東京都足立区",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/ninja-inn-ren-yin-jia-wu-fan-ye.ja.html?checkin=2027-02-19&checkout=2027-02-20&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 8500,
+      "roomType": "2ベッドルーム アパートメント",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "shizuoka-east",
+      "cancellation": {
+        "text": "2027年2月12日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-19",
+        "checkout": "2027-02-20",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,800 ＋税・手数料（￥1,200）」と表示され、税込総額13,000円を確認（2027年2月12日前までキャンセル無料）",
+      "hotelName": "Sky Villa 湯河原 オーシャンビュー個室 無料送迎 無料駐車場 シャワー24時間",
+      "id": "sky-villa-yugawara-20270219",
+      "location": "神奈川県湯河原町",
       "meal": {
         "code": "none",
         "label": "素泊まり（朝食￥600有料）"
       },
-      "cancellation": {
-        "text": "2027年2月5日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-02-12",
-        "checkout": "2027-02-13",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,800 ＋税・手数料（￥1,200）」と表示され、1部屋1泊の税込総額13,000円を確認（素泊まり（朝食￥600有料）・2027年2月5日前までキャンセル無料）"
-    },
-    {
-      "id": "okunikko-yumoto-yamano-yado-20270212",
-      "hotelName": "奥日光湯元温泉 山の宿",
-      "areaId": "tochigi",
-      "location": "栃木県日光市",
-      "roomType": "和室（布団4組、人数:4）",
       "planName": "フレキシブル",
-      "priceTotal": 12000,
+      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2027-02-19&checkout=2027-02-20&group_adults=4&no_rooms=1&group_children=0",
       "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
-      },
-      "cancellation": {
-        "text": "2027年2月5日前までキャンセル無料"
-      },
-      "conditions": {
-        "checkin": "2027-02-12",
-        "checkout": "2027-02-13",
-        "adults": 4,
-        "rooms": 1
-      },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/ao-ri-guang-tang-yuan-wen-quan-shan-nosu.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥12,000 税・手数料込」と表示され、1部屋1泊の税込総額12,000円を確認（素泊まり（食事なし）・2027年2月5日前までキャンセル無料）"
+      "priceTotal": 13000,
+      "roomType": "ファミリールーム　ガーデンビュー",
+      "sourceLabel": "Booking.com"
     },
     {
-      "id": "kohoku-apartment-20270212",
-      "hotelName": "Kohoku Apartment",
-      "areaId": "tokyo",
-      "location": "東京都足立区",
-      "roomType": "4人部屋（シングルベッド4台）",
-      "planName": "コスパ良し",
-      "priceTotal": 10596,
-      "priceBasis": "perRoomStayTaxIncluded",
-      "meal": {
-        "code": "none",
-        "label": "素泊まり（食事なし）"
+      "areaId": "chiba",
+      "cancellation": {
+        "text": "2027年2月25日前までキャンセル無料"
       },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-26",
+        "checkout": "2027-02-27",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,000 税・手数料込」と表示され、税込総額9,000円を確認（2027年2月25日前までキャンセル無料）",
+      "hotelName": "ののてる成田",
+      "id": "nonoteru-narita-20270226",
+      "location": "千葉県成田市",
+      "meal": {
+        "code": "breakfast",
+        "label": "朝食付き（宿泊料金に含まれます）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/nonoterucheng-tian-nono-teru-narita.ja.html?checkin=2027-02-26&checkout=2027-02-27&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9000,
+      "roomType": "エコノミー　4人部屋　共用バスルーム",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "tokyo",
       "cancellation": {
         "text": "一部返金可"
       },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
       "conditions": {
-        "checkin": "2027-02-12",
-        "checkout": "2027-02-13",
         "adults": 4,
+        "checkin": "2027-02-26",
+        "checkout": "2027-02-27",
         "rooms": 1
       },
-      "sourceLabel": "Booking.com",
-      "planUrl": "https://www.booking.com/hotel/jp/kohoku-apartment.ja.html?checkin=2027-02-12&checkout=2027-02-13&group_adults=4&no_rooms=1",
-      "checkedAt": "2026-12-18T09:45:00+09:00",
-      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥6,451 ＋税・手数料（￥4,145）」と表示され、1部屋1泊の税込総額10,596円を確認（素泊まり（食事なし）・一部返金可）"
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥9,933 税・手数料込」と表示され、税込総額9,933円を確認（一部返金可）",
+      "hotelName": "大島駅近で便利 独立浴室 シャワー トイレ完備 ミニキッチンと鍋類もあり簡単調理可 日用品充実 高速Wi-Fiとワークスペースあり 長期滞在にぴったり",
+      "id": "oshima-stay-20270226",
+      "location": "東京都江東区大島",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "コスパ良し",
+      "planUrl": "https://www.booking.com/hotel/jp/da-dao-hoteru.ja.html?checkin=2027-02-26&checkout=2027-02-27&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 9933,
+      "roomType": "クイーンルーム　クイーンベッド2台付",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "kanagawa",
+      "cancellation": {
+        "text": "2027年2月23日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-26",
+        "checkout": "2027-02-27",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,900 税・手数料込」と表示され、税込総額11,900円を確認（2027年2月23日前までキャンセル無料）",
+      "hotelName": "旅心飯店",
+      "id": "ryushin-hanten-20270226",
+      "location": "神奈川県鎌倉市",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（食事なし）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/lu-xin-fan-dian.ja.html?checkin=2027-02-26&checkout=2027-02-27&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 11900,
+      "roomType": "4人部屋",
+      "sourceLabel": "Booking.com"
+    },
+    {
+      "areaId": "shizuoka-east",
+      "cancellation": {
+        "text": "2027年2月19日前までキャンセル無料"
+      },
+      "checkedAt": "2026-12-25T09:55:00+09:00",
+      "conditions": {
+        "adults": 4,
+        "checkin": "2027-02-26",
+        "checkout": "2027-02-27",
+        "rooms": 1
+      },
+      "evidence": "Booking.comの宿ページ料金表に「大人4名、1泊」「料金 ￥11,800 ＋税・手数料（￥1,200）」と表示され、税込総額13,000円を確認（2027年2月19日前までキャンセル無料）",
+      "hotelName": "Sky Villa 湯河原 オーシャンビュー個室 無料送迎 無料駐車場 シャワー24時間",
+      "id": "sky-villa-yugawara-20270226",
+      "location": "神奈川県湯河原町",
+      "meal": {
+        "code": "none",
+        "label": "素泊まり（朝食￥600有料）"
+      },
+      "planName": "フレキシブル",
+      "planUrl": "https://www.booking.com/hotel/jp/sky-villa-yugawara-ocean-view-with-free-shuttle-free-parking.ja.html?checkin=2027-02-26&checkout=2027-02-27&group_adults=4&no_rooms=1&group_children=0",
+      "priceBasis": "perRoomStayTaxIncluded",
+      "priceTotal": 13000,
+      "roomType": "ファミリールーム　ガーデンビュー",
+      "sourceLabel": "Booking.com"
     }
   ],
-  "about": {
-    "rule": "登録できるのは、予約ページで空室と「1部屋あたり・泊数合計・税込」の総額を実際に確認できた宿だけ。1人あたりの料金は登録しない。",
-    "status": "確認済みの宿は66件（2026-12-18 09:50 JST 時点。12-18分7件、12-25分8件、01-01分3件、01-08分8件、01-15分8件、01-22分8件、01-29分8件、02-05分8件、02-12分8件）。予算15,000円条件でBooking.comの宿ページを直接確認して再登録。全9金曜×8エリアを確認し、2026-12-18の茨城（最安18,700円）と2027-01-01の神奈川（17,606円）・埼玉（15,120円）・栃木（15,580円）・群馬（16,240円）・静岡東部（21,172円）は予算超えのため0件。湯河原はshizuoka-east扱い。会員限定料金のみ・2部屋分の表示・ドミトリーベッド複数個・女性専用・4名就寝が明確でない部屋・税込合計を確定できない宿は除外。",
-    "reason": "2026-11-24 にブラウザで楽天トラベルとBooking.comを実際に開いて確認し、条件に合う6件を登録した（楽天1件・Booking.com 5件。うちJun Resort 九十九里は即時確定ではない問い合わせ型）。熱海と東京は同じ条件で1万円以内の該当がなかった（東京の最安は女性専用・会員限定のため対象外）。",
-    "limit": "このアプリは予約サイトから自動で空室を取りに行かない。画面に出るのは、人が予約ページを開いて確認し、このファイルに追加した宿だけ。",
-    "howToAdd": "ブラウザで予約ページを開き、宿名・部屋タイプ・1部屋総額（税込）・食事条件・キャンセル条件を確認してから entries に追加する。項目の説明は README.md の「データの追加方法」。追加後は npm run validate で検証する。"
-  }
+  "priceBasis": "perRoomStayTaxIncluded",
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-25T10:00:00+09:00"
 }
